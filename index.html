@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farah AlHayek</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=DM+Sans:wght@400;500;600&family=Caveat:wght@600;700&family=El+Messiri:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@700&display=swap">
+<style>
+/* VOICE airy and elegant, with small playful touches: "Beyond the Clouds"
+   IDEA the portfolio is a sky; each section is a layer of it, from the horizon up to cloud nine
+   PICTURE a morning sky of drawn clouds drifting slowly, a soft sun, and her doodles floating between them
+   COLOUR cloud white, sky #A9D5F2, cloud blue #D9EDFA, warm ivory #F7F5EF, deep blue #34536B ink, a little sunlight #FFE3A3
+   TYPE Fraunces (roman + italic) + DM Sans, Caveat notes; Arabic El Messiri + IBM Plex Sans Arabic, Aref Ruqaa notes
+   LAYOUT laptop: wide sky band, headline left over clouds, doodles drifting right; phone: headline, sky, buttons stacked */
+:root,:root[data-theme]{color-scheme:light;--white:#ffffff;--sky:#A9D5F2;--cloud:#D9EDFA;--ivory:#F7F5EF;--ink:#34536B;--ink2:#22394d;--mute:#5d768a;--deep:#2f6f9c;--deep2:#7fbde6;--acc:#FFE3A3;--line:#d6e7f3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:74px;scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--ink2);font:16px/1.65 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+html.ar body{font-family:"IBM Plex Sans Arabic","DM Sans",sans-serif}
+html.en .t-ar,html.ar .t-en{display:none}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance;color:var(--ink)}
+html.ar h1,html.ar h2,html.ar h3{font-family:"El Messiri",serif;font-weight:600;letter-spacing:0;line-height:1.35}
+em{font-style:italic;font-weight:400}
+html.ar em{font-style:normal}
+a{color:var(--deep)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--deep2);outline-offset:3px;border-radius:10px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(44px,6vw,90px);padding-inline:max(5vw,16px)}
+.white{background:var(--white)}.ivory{background:var(--ivory)}.cloudbg{background:var(--cloud)}
+.hand{font-family:Caveat,cursive;font-weight:700;color:var(--deep)}
+html.ar .hand{font-family:"Aref Ruqaa",serif}
+
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:10px;min-height:62px;flex-wrap:nowrap}
+nav .links{flex:0 1 auto;margin-inline-start:auto}
+.lang{flex:none}
+.logo{font-family:Fraunces,serif;font-size:26px;font-weight:600;color:var(--ink);text-decoration:none;flex:none}
+html.ar .logo{font-family:"El Messiri",serif}
+.logo b{color:var(--deep2)}
+.links{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{color:var(--mute);text-decoration:none;padding:12px clamp(6px,0.9vw,11px);flex:none;font-size:clamp(14px,1.2vw,15px);border-radius:10px}
+.links a:hover{color:var(--ink);background:var(--cloud)}
+.lang{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--sky);background:var(--white);color:var(--ink);font:600 15px "DM Sans","IBM Plex Sans Arabic",sans-serif;cursor:pointer}
+.lang:hover{background:var(--cloud)}
+
+.hero{position:relative;background:linear-gradient(180deg,#9fd0f1 0%,#c4e3f8 45%,#e8f4fc 80%,#ffffff 100%);overflow:hidden}
+.hero .scene{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{position:relative;max-width:1240px;margin:0 auto;padding:clamp(40px,6vw,80px) max(5vw,16px) clamp(70px,8vw,110px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:center;min-height:0}
+.hero .copy{display:flex;flex-direction:column;gap:18px;max-width:640px}
+.hero .hi{font-size:clamp(28px,3vw,36px);line-height:1;transform:rotate(-2deg);transform-origin:left}
+html.ar .hero .hi{font-size:clamp(22px,2.4vw,28px);transform-origin:right}
+.hero h1{font-size:clamp(42px,5.6vw,70px);line-height:1.02}
+html.ar .hero h1{font-size:clamp(40px,6vw,70px);line-height:1.3}
+.hero h1 em{color:var(--deep)}
+.roles{display:flex;flex-wrap:wrap;gap:8px}
+.roles span{background:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.9);padding:6px 14px;border-radius:99px;font-size:15px;font-weight:500;color:var(--ink)}
+.hero .lede{font-size:clamp(17px,1.6vw,19px);margin:0;color:var(--ink2);max-width:34em}
+.cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:99px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.p{background:var(--ink);color:#fff}
+.btn.s{background:rgba(255,255,255,.8);color:var(--ink);border-color:rgba(255,255,255,.95)}
+.btn:hover{transform:translateY(-1px)}
+.scroll{color:var(--mute);font-size:15px;text-decoration:none}
+.drift{animation:drift 14s ease-in-out infinite alternate}
+.drift.b{animation-duration:18s;animation-delay:-6s}
+.drift.c{animation-duration:22s;animation-delay:-11s}
+@keyframes drift{from{transform:translateX(-3%)}to{transform:translateX(3%)}}
+.bob{animation:bob 7s ease-in-out infinite}
+.bob.b{animation-delay:-2.3s}.bob.c{animation-delay:-4.6s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media(prefers-reduced-motion:reduce){.drift,.bob{animation:none}html{scroll-behavior:auto}}
+html.ar .hero .scene,html.ar footer .scene,html.ar .floaty,html.ar .sprite{transform:scaleX(-1)}
+.edge{display:block;width:100%;height:clamp(36px,6vw,80px);margin-top:-1px}
+.edge.up{position:absolute;left:0;right:0;bottom:-1px}
+
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12em),1fr));gap:0;border-block:1px solid var(--line)}
+.nums div{padding:20px 22px;border-inline-start:1px solid var(--line)}
+.nums div:first-child{border-inline-start:0}
+.nums b{display:block;font-family:Fraunces,serif;font-weight:500;font-size:clamp(30px,3.2vw,42px);line-height:1.1;color:var(--ink);white-space:nowrap}
+.nums span{font-size:14px;color:var(--mute)}
+
+.sec-h{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px;align-items:center;margin-bottom:34px}
+.sec-h .ico{grid-row:span 3;width:clamp(64px,7vw,92px);height:clamp(64px,7vw,92px);color:var(--ink)}
+.sec-h .tag{font-size:26px;line-height:1}
+html.ar .sec-h .tag{font-size:20px}
+.sec-h h2{font-size:clamp(34px,4.2vw,52px)}
+.sec-h p{margin:0;color:var(--mute);max-width:40em}
+.sub{font-size:24px;margin:44px 0 16px}
+html.ar .sub{font-size:22px}
+
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.about p{font-size:18px;margin:0 0 14px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.ivory .card,.cloudbg .card{border-color:rgba(52,83,107,.1)}
+.card h3{font-size:22px}
+.card p{margin:0}
+.top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.ic{width:52px;height:52px;color:var(--ink);flex:none}
+.meta{font-size:14px;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font-size:13px;padding:3px 11px;border-radius:99px;background:var(--cloud);color:var(--ink)}
+.cloudbg .tags span,.ivory .tags span{background:var(--white)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+
+.tl{list-style:none;margin:0;padding:0;border-inline-start:2px dashed var(--sky)}
+.tl li{position:relative;padding:2px 0 24px;padding-inline-start:28px}
+.tl li::before{content:"";position:absolute;inset-inline-start:-9px;top:8px;width:16px;height:16px;border-radius:50%;background:var(--white);border:3px solid var(--deep2)}
+.tl .k{font-size:14px;font-weight:600;color:var(--deep)}
+.tl h3{font-size:19px;line-height:1.35}
+.tl p{margin:2px 0 0;color:var(--mute);font-size:15px}
+
+.res{display:grid;gap:14px}
+.res .card{display:grid;grid-template-columns:8em minmax(0,1fr);gap:18px}
+.res .k{font-weight:600;color:var(--deep)}
+.res h3{font-size:19px;line-height:1.4;margin-bottom:6px}
+html.ar .res h3{line-height:1.6}
+.res p{color:var(--mute);font-size:15px}
+code{overflow-wrap:anywhere;font-size:14px}
+.feat{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px}
+.big{background:linear-gradient(170deg,#ffffff 0%,#eef7fd 100%);position:relative;overflow:hidden}
+.big .kpi,.card .kpi{display:flex;gap:28px;flex-wrap:wrap;margin:4px 0}
+.card .kpi b{display:block;font-family:Fraunces,serif;font-weight:500;font-size:34px;color:var(--ink);line-height:1.1;white-space:nowrap}
+.card .kpi span{font-size:14px;color:var(--mute)}
+.side{display:grid;gap:20px}
+
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filters button{font:500 15px "DM Sans","IBM Plex Sans Arabic",sans-serif;min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--white);color:var(--ink);cursor:pointer}
+.filters button:hover{border-color:var(--sky)}
+.filters button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.filters small{opacity:.7;margin-inline-start:6px}
+.cw{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19em),1fr));gap:16px}
+.cw .card{padding:20px;gap:8px}
+.cw .card h3{font-size:19px;line-height:1.3}
+.cw .card p{font-size:15px}
+.dom{font-size:13px;font-weight:600;color:var(--deep)}
+
+.nine{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.nine p{font-size:18px;margin:0 0 14px}
+.crafts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.crafts div{background:var(--white);border-radius:24px;padding:20px 12px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px;font-weight:500;color:var(--ink)}
+.crafts div:nth-child(odd){transform:rotate(-1.5deg)}.crafts div:nth-child(even){transform:rotate(1.5deg) translateY(8px)}
+.crafts svg{width:64px;height:64px;color:var(--ink)}
+
+.horizon{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.horizon::before{content:"";position:absolute;left:0;right:0;top:34px;border-top:2px dashed var(--sky)}
+.horizon .stop{position:relative;padding-top:68px}
+.horizon .stop svg{position:absolute;top:0;inset-inline-start:0;width:68px;height:68px;color:var(--ink);background:var(--white);border-radius:50%}
+.horizon h3{font-size:21px;margin-bottom:6px}
+.horizon p{margin:0;color:var(--mute)}
+.horizon .k{font-size:14px;font-weight:600;color:var(--deep);display:block;margin-bottom:4px}
+
+footer{position:relative;background:linear-gradient(180deg,#D9EDFA 0%,#d9edfa 40%,#a9d5f2 100%);overflow:hidden}
+footer .in{position:relative;max-width:1240px;margin:0 auto;padding:clamp(70px,9vw,120px) max(5vw,16px) 40px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px}
+footer h2{font-size:clamp(34px,5vw,58px)}
+footer p{margin:0;max-width:32em;color:var(--ink2)}
+footer small{margin-top:30px;color:var(--ink);font-size:13px}
+
+.pairs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.pair{background:var(--white);border-radius:24px;padding:18px;display:grid;grid-template-columns:auto auto auto;justify-content:start;align-items:center;gap:6px 10px}
+.pair svg{width:56px;height:56px;color:var(--ink)}
+.pair .arr{font-size:22px;color:var(--deep2)}
+html.ar .pair .arr{transform:scaleX(-1)}
+.pair p{grid-column:1/-1;margin:6px 0 0;font-size:15px;color:var(--ink2)}
+.comp{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1px solid rgba(52,83,107,.15)}
+.comp li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:2px 18px;padding:14px 0;border-bottom:1px solid rgba(52,83,107,.15)}
+.comp .k{grid-row:span 2;font-size:14px;font-weight:600;color:var(--deep)}
+.comp b{font-weight:600;color:var(--ink)}
+.comp li>span:last-child{color:var(--mute);font-size:15px}
+@media(max-width:900px){.pairs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pairs{grid-template-columns:minmax(0,1fr)}.comp li{grid-template-columns:minmax(0,1fr)}.comp .k{grid-row:auto}}
+.band{position:relative}
+.sprite{position:absolute;top:clamp(6px,2vw,24px);inset-inline-end:max(5vw,16px);width:clamp(110px,12vw,170px);height:auto;color:var(--ink);pointer-events:none}
+@media(max-width:900px){.sprite{display:none}}
+.view{display:none}
+.view.on{display:block}
+.edge:not(.up){display:none}
+section.view{min-height:62vh;padding-top:clamp(36px,5vw,64px)!important}
+.exh{display:flex;flex-direction:column;gap:2px;font-size:clamp(30px,3.6vw,44px);margin-bottom:22px}
+.exh .hand{font-size:26px;line-height:1}
+html.ar .exh .hand{font-size:20px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px}
+.tile{position:relative;display:flex;flex-direction:column;gap:6px;padding:22px 22px 20px;border-radius:28px;background:#ffffff;border:1px solid var(--line);text-decoration:none;color:var(--ink2);transition:transform .2s,box-shadow .2s}
+.tile:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(52,83,107,.12)}
+.tile svg{width:60px;height:60px;color:var(--ink);margin-bottom:4px}
+.tile b{font-family:Fraunces,serif;font-weight:500;font-size:23px;color:var(--ink)}
+html.ar .tile b{font-family:"El Messiri",serif;font-weight:600}
+.tile .d{font-size:15px;color:var(--mute)}
+.tile .go{position:absolute;top:20px;inset-inline-end:22px;font-size:22px;color:var(--deep2)}
+html.ar .tile .go{transform:scaleX(-1)}
+.pager{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:44px;padding-top:22px;border-top:1px solid rgba(52,83,107,.15)}
+.pager a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:99px;background:var(--white);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600}
+.pager a:hover{border-color:var(--sky)}
+.pager .nx{background:var(--ink);color:#fff;border-color:var(--ink);margin-inline-start:auto}
+.links a[aria-current=page]{color:var(--ink);background:var(--cloud);font-weight:600}
+@media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr);min-height:0}.hero .floaty{display:none}.two,.feat,.nine{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid2,.grid3{grid-template-columns:minmax(0,1fr)}.res .card{grid-template-columns:minmax(0,1fr);gap:4px}nav .wrap{flex-wrap:wrap}.links{order:3;width:100%;margin-inline-start:0}.lang{margin-inline-start:auto}.horizon{grid-template-columns:minmax(0,1fr)}.horizon::before{display:none}.crafts{grid-template-columns:repeat(2,minmax(0,1fr))}.nums div{border-inline-start:0;border-top:1px solid var(--line)}.sec-h{grid-template-columns:minmax(0,1fr)}.sec-h .ico{grid-row:auto;width:56px;height:56px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="cl" viewBox="0 0 160 80"><path d="M26 74a22 22 0 0 1 6-43 30 30 0 0 1 56-12 25 25 0 0 1 42 16 20 20 0 0 1 4 39z" fill="#dcecf8"/><path d="M26 70a22 22 0 0 1 6-43 30 30 0 0 1 56-12 25 25 0 0 1 42 16 20 20 0 0 1 4 39z" fill="#ffffff"/><path d="M40 40q6-10 18-10" fill="none" stroke="#eef6fd" stroke-width="5" stroke-linecap="round"/></symbol>
+    <symbol id="cl2" viewBox="0 0 120 60"><path d="M18 56a16 16 0 0 1 4-31 22 22 0 0 1 40-9 18 18 0 0 1 32 11 15 15 0 0 1 4 29z" fill="#dcecf8"/><path d="M18 53a16 16 0 0 1 4-31 22 22 0 0 1 40-9 18 18 0 0 1 32 11 15 15 0 0 1 4 29z" fill="#ffffff"/></symbol>
+
+    <symbol id="i-robot" viewBox="0 0 64 64"><line x1="32" y1="6" x2="32" y2="14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="6" r="3.5" style="fill:var(--acc)"/><rect x="10" y="14" width="44" height="34" rx="12" fill="#fff" stroke="currentColor" stroke-width="3"/><circle cx="24" cy="30" r="4.5" fill="currentColor"/><circle cx="40" cy="30" r="4.5" fill="currentColor"/><path d="M25 40q7 5 14 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="17" cy="38" r="3" style="fill:var(--acc)"/><circle cx="47" cy="38" r="3" style="fill:var(--acc)"/><rect x="20" y="50" width="24" height="8" rx="4" fill="currentColor" opacity=".25"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 64 64"><g stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="22" y1="6" x2="22" y2="14"/><line x1="32" y1="6" x2="32" y2="14"/><line x1="42" y1="6" x2="42" y2="14"/><line x1="22" y1="50" x2="22" y2="58"/><line x1="32" y1="50" x2="32" y2="58"/><line x1="42" y1="50" x2="42" y2="58"/><line x1="6" y1="22" x2="14" y2="22"/><line x1="6" y1="32" x2="14" y2="32"/><line x1="6" y1="42" x2="14" y2="42"/><line x1="50" y1="22" x2="58" y2="22"/><line x1="50" y1="32" x2="58" y2="32"/><line x1="50" y1="42" x2="58" y2="42"/></g><rect x="14" y="14" width="36" height="36" rx="8" fill="#fff" stroke="currentColor" stroke-width="3"/><text x="32" y="38" text-anchor="middle" font-family="DM Sans,sans-serif" font-weight="700" font-size="15" fill="currentColor">AI</text></symbol>
+    <symbol id="i-bulb" viewBox="0 0 64 64"><path d="M32 8a18 18 0 0 0-10 33v7h20v-7A18 18 0 0 0 32 8z" fill="#fff" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M26 30l4 5 4-8 4 6" fill="none" style="stroke:var(--deep2)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="24" y="50" width="16" height="6" rx="3" fill="currentColor"/><g stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity=".5"><line x1="6" y1="24" x2="11" y2="24"/><line x1="53" y1="24" x2="58" y2="24"/><line x1="12" y1="8" x2="16" y2="12"/><line x1="52" y1="8" x2="48" y2="12"/></g></symbol>
+    <symbol id="i-cap" viewBox="0 0 64 64"><path d="M4 26l28-12 28 12-28 12z" fill="#fff" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M16 32v12c0 5 32 5 32 0V32" fill="none" stroke="currentColor" stroke-width="3"/><line x1="56" y1="28" x2="56" y2="44" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="56" cy="47" r="3.5" style="fill:var(--acc)"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="#fff" stroke="currentColor" stroke-width="3"/><path d="M14 32h6l4-12 6 24 6-20 4 8h10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-book" viewBox="0 0 64 64"><path d="M32 16c-8-5-18-5-24-3v36c6-2 16-2 24 3 8-5 18-5 24-3V13c-6-2-16-2-24 3z" fill="#fff" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><line x1="32" y1="16" x2="32" y2="52" stroke="currentColor" stroke-width="3"/><path d="M38 26q6-2 12 0M38 34q6-2 12 0" style="stroke:var(--deep2)" stroke-width="3" fill="none" stroke-linecap="round"/></symbol>
+    <symbol id="i-circuit" viewBox="0 0 64 64"><rect x="6" y="10" width="52" height="44" rx="10" fill="#fff" stroke="currentColor" stroke-width="3"/><path d="M14 22h12l6 10h18M14 42h10l6-10M42 20v12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="32" r="4" style="fill:var(--acc)" stroke="currentColor" stroke-width="2"/><circle cx="42" cy="18" r="3" fill="currentColor"/><circle cx="14" cy="22" r="3" fill="currentColor"/><circle cx="14" cy="42" r="3" fill="currentColor"/></symbol>
+    <symbol id="i-head" viewBox="0 0 64 64"><path d="M12 38V32a20 20 0 0 1 40 0v6" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><rect x="8" y="36" width="12" height="18" rx="5" fill="#fff" stroke="currentColor" stroke-width="3"/><rect x="44" y="36" width="12" height="18" rx="5" fill="#fff" stroke="currentColor" stroke-width="3"/><path d="M26 44q3-5 6 0t6 0" fill="none" style="stroke:var(--deep2)" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-pi" viewBox="0 0 64 64"><rect x="6" y="14" width="52" height="36" rx="6" fill="#fff" stroke="currentColor" stroke-width="3"/><g fill="currentColor"><circle cx="13" cy="20" r="2"/><circle cx="51" cy="20" r="2"/><circle cx="13" cy="44" r="2"/><circle cx="51" cy="44" r="2"/></g><g stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="20" y1="10" x2="20" y2="14"/><line x1="26" y1="10" x2="26" y2="14"/><line x1="32" y1="10" x2="32" y2="14"/><line x1="38" y1="10" x2="38" y2="14"/><line x1="44" y1="10" x2="44" y2="14"/></g><rect x="22" y="24" width="16" height="16" rx="3" style="fill:var(--acc)" stroke="currentColor" stroke-width="2.5"/><rect x="44" y="30" width="10" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2.5"/></symbol>
+    <symbol id="i-yarn" viewBox="0 0 64 64"><circle cx="30" cy="32" r="20" style="fill:var(--acc)" stroke="currentColor" stroke-width="3"/><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M14 24q16 4 30-8"/><path d="M11 34q20 2 36-14"/><path d="M16 46q18-6 32-20"/><path d="M26 51q12-8 22-24"/></g><path d="M48 44q8 4 6 12t8 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><line x1="40" y1="6" x2="22" y2="58" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 64 64"><path d="M32 6C16 6 6 18 6 31c0 14 12 26 26 26 5 0 6-4 4-7s-1-7 4-7h8c7 0 12-5 12-12C60 16 48 6 32 6z" fill="#fff" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="20" cy="26" r="5" fill="#59b8f0"/><circle cx="32" cy="17" r="5" style="fill:var(--acc)"/><circle cx="45" cy="22" r="5" fill="#c9d2fa"/><circle cx="18" cy="40" r="5" fill="#ffe08a"/></symbol>
+    <symbol id="i-pencil" viewBox="0 0 64 64"><path d="M14 50l4-14 26-26 10 10-26 26z" fill="#fff" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M40 14l10 10" stroke="currentColor" stroke-width="3"/><path d="M44 10l4-4 10 10-4 4" style="fill:var(--acc)" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M14 50l4-14 10 10z" fill="currentColor" opacity=".3"/><path d="M8 58q10-4 20 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity=".5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 64 64"><path d="M32 6l6 20 20 6-20 6-6 20-6-20-20-6 20-6z" fill="#ffe08a" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 64 64"><path d="M32 54S8 40 8 24a12 12 0 0 1 24-4 12 12 0 0 1 24 4c0 16-24 30-24 30z" style="fill:var(--acc)" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M18 24q2-6 8-6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 64 64"><path d="M18 48a12 12 0 0 1-1-24 16 16 0 0 1 30-2 12 12 0 0 1 1 26z" fill="#fff" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="26" cy="36" r="2.5" fill="currentColor"/><circle cx="40" cy="36" r="2.5" fill="currentColor"/><path d="M29 41q4 3 8 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 64 64"><path d="M28 6h8l2 8 6 3 7-4 6 6-4 7 3 6 8 2v8l-8 2-3 6 4 7-6 6-7-4-6 3-2 8h-8l-2-8-6-3-7 4-6-6 4-7-3-6-8-2v-8l8-2 3-6-4-7 6-6 7 4 6-3z" fill="#fff" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="32" cy="32" r="9" style="fill:var(--acc)" stroke="currentColor" stroke-width="3"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 64 64"><path d="M20 28v-8a12 12 0 0 1 24 0v8" fill="none" stroke="currentColor" stroke-width="3.5"/><rect x="12" y="28" width="40" height="28" rx="8" fill="#fff" stroke="currentColor" stroke-width="3"/><path d="M22 42q4-6 8 0t8 0 8 0" fill="none" style="stroke:var(--deep2)" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-pill" viewBox="0 0 64 64"><rect x="6" y="22" width="52" height="20" rx="10" transform="rotate(-35 32 32)" fill="#fff" stroke="currentColor" stroke-width="3"/><path d="M32 32l-11 15a10 10 0 0 1-13-15l10-13z" transform="rotate(0)" style="fill:var(--acc)" opacity=".9"/><path d="M26 22l12 18" stroke="currentColor" stroke-width="3"/><circle cx="50" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/></symbol>
+    <symbol id="i-flower" viewBox="0 0 64 64"><g fill="#ffe08a" stroke="currentColor" stroke-width="2.5"><ellipse cx="32" cy="12" rx="6" ry="9"/><ellipse cx="32" cy="38" rx="6" ry="9"/><ellipse cx="19" cy="25" rx="9" ry="6"/><ellipse cx="45" cy="25" rx="9" ry="6"/></g><circle cx="32" cy="25" r="7" fill="#b07a3a" stroke="currentColor" stroke-width="2.5"/><path d="M32 46v14M32 54q-8-6-12-2M32 52q8-6 12-2" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-car" viewBox="0 0 64 64"><path d="M8 40v-8l6-12h30l10 12h4v8z" fill="#fff" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M18 22l-4 10h16V22zM34 22v10h14l-8-10z" fill="#bfe6fb" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="42" r="6" style="fill:var(--acc)" stroke="currentColor" stroke-width="3"/><circle cx="46" cy="42" r="6" style="fill:var(--acc)" stroke="currentColor" stroke-width="3"/></symbol>
+    <symbol id="i-zip" viewBox="0 0 64 64"><rect x="12" y="6" width="40" height="52" rx="8" fill="#fff" stroke="currentColor" stroke-width="3"/><g fill="currentColor"><rect x="28" y="10" width="8" height="4" rx="1"/><rect x="28" y="18" width="8" height="4" rx="1"/><rect x="28" y="26" width="8" height="4" rx="1"/></g><rect x="25" y="34" width="14" height="14" rx="4" style="fill:var(--acc)" stroke="currentColor" stroke-width="2.5"/></symbol>
+    <symbol id="i-net" viewBox="0 0 64 64"><g stroke="currentColor" stroke-width="3"><line x1="32" y1="16" x2="14" y2="46"/><line x1="32" y1="16" x2="50" y2="46"/><line x1="14" y1="46" x2="50" y2="46"/></g><circle cx="32" cy="14" r="9" style="fill:var(--acc)" stroke="currentColor" stroke-width="3"/><circle cx="14" cy="48" r="8" fill="#fff" stroke="currentColor" stroke-width="3"/><circle cx="50" cy="48" r="8" fill="#fff" stroke="currentColor" stroke-width="3"/></symbol>
+    <symbol id="i-speaker" viewBox="0 0 64 64"><rect x="14" y="6" width="36" height="52" rx="8" fill="#fff" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="20" r="6" style="fill:var(--acc)" stroke="currentColor" stroke-width="2.5"/><circle cx="32" cy="42" r="10" fill="#bfe6fb" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="42" r="3" fill="currentColor"/></symbol>
+    <symbol id="i-motor" viewBox="0 0 64 64"><rect x="8" y="18" width="36" height="28" rx="6" fill="#fff" stroke="currentColor" stroke-width="3"/><rect x="44" y="26" width="8" height="12" rx="2" style="fill:var(--acc)" stroke="currentColor" stroke-width="2.5"/><line x1="52" y1="32" x2="60" y2="32" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M16 26v12M24 26v12M32 26v12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity=".5"/><path d="M4 54q6-4 12 0t12 0 12 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-plant" viewBox="0 0 64 64"><path d="M18 40h28l-4 18H22z" style="fill:var(--acc)" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M32 40V22" stroke="currentColor" stroke-width="3"/><path d="M32 28c-12 0-16-10-16-16 10 0 16 6 16 16zM32 24c0-10 6-16 16-16 0 8-6 16-16 16z" fill="#bfe6a8" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cam" viewBox="0 0 64 64"><rect x="8" y="18" width="48" height="34" rx="8" fill="#fff" stroke="currentColor" stroke-width="3"/><path d="M22 18l4-8h12l4 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="32" cy="35" r="10" fill="#bfe6fb" stroke="currentColor" stroke-width="3"/><circle cx="48" cy="26" r="2.5" fill="#f0a0b6"/></symbol>
+  
+    <symbol id="i-bird" viewBox="0 0 64 64"><path d="M6 34q12-14 26-4 14-14 26-4-10 2-16 10-10 14-26 6" fill="#fff" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="44" cy="30" r="2.5" fill="currentColor"/><path d="M52 30l6 2-6 2" style="fill:var(--acc)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-drone" viewBox="0 0 64 64"><g stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="20" y1="30" x2="12" y2="20"/><line x1="44" y1="30" x2="52" y2="20"/></g><g fill="#fff" stroke="currentColor" stroke-width="2.5"><ellipse cx="12" cy="18" rx="10" ry="3"/><ellipse cx="52" cy="18" rx="10" ry="3"/></g><rect x="18" y="26" width="28" height="16" rx="8" fill="#fff" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="34" r="4" style="fill:var(--acc)" stroke="currentColor" stroke-width="2"/><path d="M24 42l-4 8M40 42l4 8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-ear" viewBox="0 0 64 64"><path d="M20 26a14 14 0 0 1 28 0c0 10-8 12-10 20-2 7-8 10-14 6" fill="#fff" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M28 26a6 6 0 0 1 12 0c0 4-4 6-6 9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M52 18q5 8 0 16M57 14q8 12 0 24" fill="none" style="stroke:var(--deep2)" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-neuron" viewBox="0 0 64 64"><g stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"><path d="M24 28L8 14M24 32H6M26 38L12 52M40 32h18M50 32l6-8M50 32l6 8"/></g><circle cx="32" cy="32" r="11" style="fill:var(--acc)" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="32" r="4" fill="currentColor"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 64 64"><path d="M4 32q28-30 56 0-28 30-56 0z" fill="#fff" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="32" cy="32" r="11" fill="#bfe6fb" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="32" r="4.5" fill="currentColor"/><circle cx="36" cy="28" r="2" fill="#fff"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 64 64"><path d="M20 8h24v14a12 12 0 0 1-24 0z" style="fill:var(--acc)" stroke="currentColor" stroke-width="3"/><path d="M20 14H10q0 12 12 12M44 14h10q0 12-12 12" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 34v10M22 56h20l-2-12H24z" fill="#fff" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 64 64"><path d="M32 58c-12 0-20-8-20-18 0-12 12-16 12-30 8 4 12 12 10 20 4-2 6-6 6-10 8 6 12 14 12 20 0 10-8 18-20 18z" style="fill:var(--acc)" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M32 52c-5 0-8-3-8-8 0-5 6-8 6-14 6 4 10 8 10 14 0 5-3 8-8 8z" fill="#fff" stroke="currentColor" stroke-width="2.5"/></symbol>
+  </defs>
+</svg>
+
+<nav aria-label="Sections"><div class="wrap">
+  <a class="logo" href="#home"><span class="t-en">Farah<b>.</b></span><span class="t-ar">فرح<b>.</b></span></a>
+  <div class="links">
+    <a href="#home"><span class="t-en">Home</span><span class="t-ar">الرئيسية</span></a>
+    <a href="#projects"><span class="t-en">Projects</span><span class="t-ar">المشاريع</span></a>
+    <a href="#robotics"><span class="t-en">Robotics</span><span class="t-ar">الروبوتات</span></a>
+    <a href="#research"><span class="t-en">Research</span><span class="t-ar">الأبحاث</span></a>
+    <a href="#coursework"><span class="t-en">Coursework</span><span class="t-ar">المواد</span></a>
+    <a href="#teaching"><span class="t-en">Teaching</span><span class="t-ar">التعليم</span></a>
+    <a href="#contact"><span class="t-en">Contact</span><span class="t-ar">تواصل</span></a>
+  </div>
+  <button class="lang" id="lang" type="button">عربي</button>
+</div></nav>
+
+<div class="view" id="home" data-v="home">
+<header class="hero" id="top">
+  <svg class="scene" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs><radialGradient id="sun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff7dc"/><stop offset=".35" stop-color="#ffeec0" stop-opacity=".9"/><stop offset="1" stop-color="#ffe3a3" stop-opacity="0"/></radialGradient></defs>
+    <circle cx="1180" cy="140" r="210" fill="url(#sun)"/>
+    <circle cx="1180" cy="140" r="52" fill="#fff6d6"/>
+    <g class="drift c"><use href="#cl2" x="800" y="40" width="170" height="85" opacity=".85"/><use href="#cl2" x="1260" y="330" width="150" height="75" opacity=".8"/></g>
+    <g class="drift b" style="color:#34536B"><use href="#i-drone" x="760" y="150" width="64" height="64"/></g>
+    <g class="drift"><use href="#cl" x="-40" y="660" width="300" height="150"/><use href="#cl" x="1100" y="560" width="300" height="150"/></g>
+  </svg>
+  <div class="in">
+    <div class="copy">
+      <span class="hand hi"><span class="t-en">Hi, I'm Farah AlHayek ☁</span><span class="t-ar">أهلاً، أنا فرح الحايك ☁</span></span>
+      <h1><span class="t-en">A little curiosity,<br><em>a lot of possibilities.</em></span><span class="t-ar">قليلٌ من الفضول،<br><em>وكثيرٌ من الاحتمالات.</em></span></h1>
+      <div class="roles">
+        <span class="t-en">Computer Engineer</span><span class="t-ar">مهندسة حاسوب</span>
+        <span class="t-en">AI Researcher</span><span class="t-ar">باحثة في الذكاء الاصطناعي</span>
+        <span class="t-en">Creative Explorer</span><span class="t-ar">مستكشفة مبدعة</span>
+      </div>
+      <p class="lede"><span class="t-en">A space for everything I learn, build, imagine and create: AI that listens, circuits that come alive, and lessons that make tech feel possible.</span><span class="t-ar">مساحة لكل ما أتعلّمه وأبنيه وأتخيّله وأصنعه: ذكاء اصطناعي يُصغي، ودارات تنبض بالحياة، ودروس تجعل التقنية في متناول الجميع.</span></p>
+      <div class="cta"><a class="btn p" href="#explore"><span class="t-en">Explore my world ↓</span><span class="t-ar">استكشف عالمي ↓</span></a><a class="btn s" href="https://github.com/hayooka">GitHub</a></div>
+    </div>
+    <svg class="floaty" viewBox="0 0 500 520" aria-hidden="true" style="width:100%;height:auto;color:var(--ink)">
+      <use href="#cl" x="70" y="250" width="360" height="180"/>
+      <g class="bob"><use href="#i-robot" x="180" y="150" width="140" height="140"/></g>
+      <g class="bob b"><use class="keep" href="#i-chip" x="40" y="70" width="96" height="96"/></g>
+      <g class="bob c"><use href="#i-head" x="360" y="60" width="96" height="96"/></g>
+      <g class="bob"><use href="#i-yarn" x="390" y="250" width="72" height="72"/></g>
+      <g class="bob b"><use href="#i-palette" x="20" y="250" width="76" height="76"/></g>
+      <g class="bob c"><use href="#i-bulb" x="230" y="10" width="78" height="78"/></g>
+      <use href="#i-star" x="150" y="20" width="30" height="30"/><use href="#i-star" x="330" y="190" width="24" height="24"/><use href="#i-heart" x="120" y="200" width="28" height="28"/>
+    </svg>
+  </div>
+  <svg class="edge up" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 80V48c40-30 80-30 110-6 30-34 90-34 120 0 28-22 70-22 96 2 36-40 104-40 140 0 26-20 62-20 86 4 34-32 90-32 120 0 30-26 74-26 100 0 36-36 98-36 130 2 24-18 58-18 80 0 40-30 92-30 118 0 30-24 70-24 100 0V80z" fill="#ffffff"/></svg>
+</header>
+<section class="band white" id="about"><div class="wrap">
+  <div class="sec-h"><svg class="ico" aria-hidden="true"><use href="#i-cloud"/></svg><span class="hand tag"><span class="t-en">The Horizon</span><span class="t-ar">الأفق</span></span><h2><span class="t-en">About me</span><span class="t-ar">عنّي</span></h2><p><span class="t-en">My background, education and the journey so far.</span><span class="t-ar">خلفيتي ودراستي والرحلة حتى الآن.</span></p></div>
+  <div class="two">
+    <div class="about">
+      <p><span class="t-en">I'm a Palestinian computer engineer based in Kuwait, and I can't leave a "why" alone. I like taking hard things apart until they make sense, whether that's a GRU, a filter circuit or a sorting algorithm.</span><span class="t-ar">أنا مهندسة حاسوب فلسطينية مقيمة في الكويت، لا أستطيع ترك سؤال "لماذا" بلا إجابة. أحبّ تفكيك الأشياء الصعبة حتى تصبح مفهومة، سواء كانت نموذج GRU أو دارة ترشيح أو خوارزمية ترتيب.</span></p>
+      <p><span class="t-en">My work lives where AI meets real devices: sound, sensors and signals on hardware people can wear and use. I also teach, because explaining something well is the best test of understanding it.</span><span class="t-ar">يقع عملي حيث يلتقي الذكاء الاصطناعي بالأجهزة الحقيقية: الصوت والحساسات والإشارات على أجهزة يرتديها الناس ويستخدمونها. وأعلّم أيضاً، لأن شرح الفكرة جيداً هو أفضل اختبار لفهمها.</span></p>
+      <p class="hand" style="font-size:26px;margin-top:6px"><span class="t-en">analytical, but artistic ✎</span><span class="t-ar" style="font-size:20px">عقل تحليلي وروح فنانة ✎</span></p>
+    </div>
+    <ul class="tl">
+      <li><span class="k"><span class="t-en">2026 – now</span><span class="t-ar">2026 – الآن</span></span><h3><span class="t-en">MSc Data Science and AI</span><span class="t-ar">ماجستير علوم البيانات والذكاء الاصطناعي</span></h3><p><span class="t-en">Abdullah Al Salem University, Kuwait</span><span class="t-ar">جامعة عبدالله السالم، الكويت</span></p></li>
+      <li><span class="k"><span class="t-en">June 2026</span><span class="t-ar">يونيو 2026</span></span><h3><span class="t-en">Presented my graduation project at IEEE BioSMART 2026</span><span class="t-ar">قدّمت مشروع تخرّجي في مؤتمر IEEE BioSMART 2026</span></h3><p><span class="t-en">Oral presentation, a few months after graduating</span><span class="t-ar">عرض شفهي، بعد التخرّج ببضعة أشهر</span></p></li>
+      <li><span class="k">2021 – 2026</span><h3><span class="t-en">BSc Computer Engineering · GPA 3.974 / 4.0</span><span class="t-ar">بكالوريوس هندسة الحاسوب · معدل 3.974 من 4.0</span></h3><p><span class="t-en">American University of the Middle East (AUM), Kuwait</span><span class="t-ar">الجامعة الأمريكية في الشرق الأوسط (AUM)، الكويت</span></p></li>
+      <li><span class="k">2025 – 2026</span><h3><span class="t-en">Certificate in AI &amp; Entrepreneurship · GPA 4.0 / 4.0</span><span class="t-ar">شهادة الذكاء الاصطناعي وريادة الأعمال · معدل 4.0 من 4.0</span></h3><p><span class="t-en">AUM programme with UC Berkeley AMENA. My project here was the HAI digital twin (AI 499).</span><span class="t-ar">برنامج AUM بالتعاون مع UC Berkeley AMENA. كان مشروعي فيه التوأم الرقمي HAI (AI 499).</span></p></li>
+      <li><span class="k"><span class="t-en">Fall 2025 – Spring 2026</span><span class="t-ar">خريف 2025 – ربيع 2026</span></span><h3><span class="t-en">Graduation project: SoundSense</span><span class="t-ar">مشروع التخرّج: SoundSense</span></h3><p><span class="t-en">Built alongside the Berkeley programme, in my final year at AUM</span><span class="t-ar">بالتوازي مع برنامج Berkeley، في سنتي الأخيرة في AUM</span></p></li>
+    </ul>
+  </div>
+</div></section>
+<section class="band ivory" id="explore" style="padding-top:clamp(12px,2vw,24px)"><div class="wrap">
+  <h2 class="exh"><span class="hand"><span class="t-en">Pick a cloud ☁</span><span class="t-ar">اختر غيمة ☁</span></span><span class="t-en">Explore my world</span><span class="t-ar">استكشف عالمي</span></h2>
+  <div class="tiles"><a class="tile" href="#projects"><svg aria-hidden="true"><use href="#i-head"/></svg><b><span class="t-en">Projects</span><span class="t-ar">المشاريع</span></b><span class="d"><span class="t-en">SoundSense, a GRU digital twin, an ESP32 camera and more</span><span class="t-ar">SoundSense، وتوأم رقمي بـ GRU، وكاميرا ESP32 وغيرها</span></span><span class="go" aria-hidden="true">→</span></a><a class="tile" href="#robotics"><svg aria-hidden="true"><use href="#i-drone"/></svg><b><span class="t-en">Robotics</span><span class="t-ar">الروبوتات</span></b><span class="d"><span class="t-en">WRO 2025: 36th worldwide, 1st in the GCC</span><span class="t-ar">WRO 2025: المركز 36 عالمياً والأول خليجياً</span></span><span class="go" aria-hidden="true">→</span></a><a class="tile" href="#research"><svg aria-hidden="true"><use href="#i-book"/></svg><b><span class="t-en">Research</span><span class="t-ar">الأبحاث</span></b><span class="d"><span class="t-en">Two papers in 2026, IEEE and MDPI</span><span class="t-ar">ورقتان في 2026، في IEEE وMDPI</span></span><span class="go" aria-hidden="true">→</span></a><a class="tile" href="#coursework"><svg aria-hidden="true"><use href="#i-circuit"/></svg><b><span class="t-en">Coursework</span><span class="t-ar">المواد</span></b><span class="d"><span class="t-en">13 engineering builds, from circuits to AI on an FPGA</span><span class="t-ar">13 مشروعاً هندسياً، من الدارات حتى الذكاء الاصطناعي على FPGA</span></span><span class="go" aria-hidden="true">→</span></a><a class="tile" href="#teaching"><svg aria-hidden="true"><use href="#i-bulb"/></svg><b><span class="t-en">Teaching</span><span class="t-ar">التعليم</span></b><span class="d"><span class="t-en">Kids’ workshops, Preply, labs and teacher training</span><span class="t-ar">ورش للأطفال وPreply والمختبرات وتدريب المعلمين</span></span><span class="go" aria-hidden="true">→</span></a></div>
+</div></section>
+<section class="band cloudbg" id="next" style="padding-top:clamp(20px,3vw,40px)"><div class="wrap">
+  <svg class="sprite" viewBox="0 0 170 150" aria-hidden="true"><use href="#cl2" x="0" y="82" width="120" height="60"/><g class="bob c"><use href="#i-drone" x="70" y="6" width="80" height="80"/></g><use href="#i-star" x="20" y="20" width="24" height="24"/></svg>
+  <div class="sec-h"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><span class="hand tag"><span class="t-en">Beyond the Horizon</span><span class="t-ar">ما وراء الأفق</span></span><h2><span class="t-en">Learning now, and what's next</span><span class="t-ar">ما أتعلّمه الآن، وما هو قادم</span></h2><p><span class="t-en">Where my curiosity is taking me.</span><span class="t-ar">إلى أين يأخذني فضولي.</span></p></div>
+  <div class="horizon">
+    <div class="stop"><svg aria-hidden="true"><use href="#i-book"/></svg><span class="k"><span class="t-en">Learning now</span><span class="t-ar">أتعلّم الآن</span></span><h3><span class="t-en">From RNNs to attention</span><span class="t-ar">من RNN إلى الانتباه</span></h3><p><span class="t-en">Working my way from RNNs and LSTM/GRU through seq2seq to "Attention Is All You Need", in my own Kaggle notebook.</span><span class="t-ar">أتدرّج من RNN وLSTM/GRU مروراً بـ seq2seq حتى ورقة "Attention Is All You Need"، في دفتر Kaggle خاص بي.</span></p></div>
+    <div class="stop"><svg aria-hidden="true"><use href="#i-chip"/></svg><span class="k"><span class="t-en">Researching</span><span class="t-ar">أبحث في</span></span><h3><span class="t-en">Uncertainty-aware attention</span><span class="t-ar">انتباه يراعي عدم اليقين</span></h3><p><span class="t-en">A research proposal for my MSc on Transformers whose attention is penalized by uncertainty.</span><span class="t-ar">مقترح بحثي في الماجستير عن نماذج Transformer تُعاقَب فيها أوزان الانتباه حسب عدم اليقين.</span></p></div>
+    <div class="stop"><svg aria-hidden="true"><use href="#i-robot"/></svg><span class="k"><span class="t-en">Next</span><span class="t-ar">الخطوة القادمة</span></span><h3><span class="t-en">Robot learning, and research abroad</span><span class="t-ar">تعلّم الروبوتات، والبحث في الخارج</span></h3><p><span class="t-en">Graduate research in AI and machine learning, and summer research opportunities from mid-2027.</span><span class="t-ar">أبحاث الدراسات العليا في الذكاء الاصطناعي وتعلّم الآلة، وفرص بحثية صيفية ابتداءً من منتصف 2027.</span></p></div>
+  </div>
+</div></section>
+</div>
+
+
+
+<svg class="edge" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true" style="background:#ffffff"><path d="M0 80V48c40-30 80-30 110-6 30-34 90-34 120 0 28-22 70-22 96 2 36-40 104-40 140 0 26-20 62-20 86 4 34-32 90-32 120 0 30-26 74-26 100 0 36-36 98-36 130 2 24-18 58-18 80 0 40-30 92-30 118 0 30-24 70-24 100 0V80z" fill="#F7F5EF"/></svg>
+<section class="band ivory view" id="projects" data-v="projects" style="padding-top:clamp(20px,3vw,40px)"><div class="wrap">
+  <svg class="sprite" viewBox="0 0 170 150" aria-hidden="true"><use href="#cl" x="0" y="62" width="170" height="85"/><g class="bob"><use href="#i-robot" x="50" y="0" width="72" height="72"/></g></svg>
+  <div class="sec-h"><svg class="ico" aria-hidden="true"><use href="#i-robot"/></svg><span class="hand tag"><span class="t-en">Higher Up</span><span class="t-ar">إلى الأعلى</span></span><h2><span class="t-en">Projects</span><span class="t-ar">المشاريع</span></h2><p><span class="t-en">Built end to end: the data, the model, and the device it runs on.</span><span class="t-ar">من البداية للنهاية: البيانات، والنموذج، والجهاز الذي يعمل عليه.</span></p></div>
+  <div class="feat">
+    <article class="card big">
+      <div class="top"><span class="meta"><span class="t-en">Graduation project · AUM · 2025–2026</span><span class="t-ar">مشروع التخرج · AUM · 2025–2026</span></span><svg class="ic" aria-hidden="true"><use href="#i-head"/></svg></div>
+      <h3 style="font-size:28px"><span class="t-en">SoundSense: a sound-based scene descriptor for people with hearing impairments</span><span class="t-ar">SoundSense: واصف للمشهد الصوتي لذوي الإعاقة السمعية</span></h3>
+      <p><span class="t-en">A wearable, real-time assistive platform for deaf and hard-of-hearing users, on a Raspberry Pi 5 with a ReSpeaker XVF3800 microphone array. It combines sound source localization, sound recognition and speech-to-text, with live direction arrows, sound labels, transcripts and haptic alerts.</span><span class="t-ar">منصة مساعدة قابلة للارتداء تعمل لحظياً للصمّ وضعاف السمع، على Raspberry Pi 5 مع مصفوفة ميكروفونات ReSpeaker XVF3800. تجمع بين تحديد مصدر الصوت والتعرّف على الأصوات وتحويل الكلام إلى نص، مع أسهم اتجاه وأسماء الأصوات ونصوص وتنبيهات اهتزازية.</span></p>
+      <div class="kpi"><div><b>99.22%</b><span class="t-en">offline localization accuracy</span><span class="t-ar">دقة تحديد الاتجاه دون اتصال</span></div><div><b>91.7%</b><span class="t-en">real time, in unseen rooms</span><span class="t-ar">لحظياً، في أماكن جديدة</span></div><div><b>24</b><span class="t-en">azimuth directions</span><span class="t-ar">اتجاهاً أفقياً</span></div></div>
+      <p><span class="t-en">My part, with Reemas Alsubaiei, was the localization module end to end: data collection, preprocessing, training and real-time deployment, using a GRU over sequences of audio frames.</span><span class="t-ar">كان دوري مع ريماس السبيعي وحدة تحديد الاتجاه كاملة: جمع البيانات ومعالجتها وتدريب النموذج وتشغيله لحظياً، باستخدام GRU يقرأ تسلسل الإطارات الصوتية.</span></p>
+      <p class="meta"><span class="t-en">Team: Reemas Alsubaiei, Mariam Alsahhaf, Ghadah Alajmi, Aliah Almutairi. Supervisor: Dr. Karim Youssef.</span><span class="t-ar">الفريق: ريماس السبيعي، مريم الصحاف، غادة العجمي، عالية المطيري. المشرف: د. كريم يوسف.</span></p>
+      <div class="tags"><span>Raspberry Pi 5</span><span>GRU</span><span>Audio DSP</span><span>Speech-to-text</span><span>Open source</span></div>
+      <a href="https://github.com/hayooka/audio_Localization_dataset">github.com/hayooka/audio_Localization_dataset</a>
+    </article>
+    <div class="side">
+      <article class="card"><div class="top"><span class="meta"><span class="t-en">AI 499 · Berkeley AMENA programme · Spring 2026</span><span class="t-ar">AI 499 · برنامج Berkeley AMENA · ربيع 2026</span></span><svg class="ic" aria-hidden="true"><use href="#i-gear"/></svg></div><h3><span class="t-en">GRU digital twin for cyber-physical attack detection</span><span class="t-ar">توأم رقمي بنموذج GRU لكشف الهجمات على الأنظمة الصناعية</span></h3><p><span class="t-en">A GRU encoder-decoder that learns how an industrial control system normally behaves from multivariate sensor data, then flags attacks with threshold-based detection across four attack scenarios. AUROC 0.903 on HAI 23.05. Qualified for the 13th Undergraduate Research &amp; Innovation Competition (May 2026).</span><span class="t-ar">نموذج GRU بمُرمّز ومفكّك يتعلّم السلوك الطبيعي لنظام تحكم صناعي من بيانات حساسات متعددة، ثم يكشف الهجمات بعتبة قرار عبر أربعة سيناريوهات هجوم. AUROC بقيمة 0.903 على HAI 23.05. تأهّل لمسابقة البحث والابتكار للطلاب الجامعيين الثالثة عشرة (مايو 2026).</span></p><div class="tags"><span>GRU encoder-decoder</span><span>Time series</span><span>ICS security</span></div><a href="https://github.com/hayooka/hai-digital-twin">hayooka/hai-digital-twin</a></article>
+      <article class="card"><div class="top"><span class="meta"><span class="t-en">Embedded · client build</span><span class="t-ar">أنظمة مدمجة · لعميل</span></span><svg class="ic" aria-hidden="true"><use href="#i-cam"/></svg></div><h3><span class="t-en">ESP32-CAM button camera</span><span class="t-ar">كاميرا ESP32-CAM بزر</span></h3><p><span class="t-en">Press a button and the ESP32-CAM sends a photo straight to a Telegram bot. Built for a client, with a setup guide in Arabic.</span><span class="t-ar">بضغطة زر ترسل ESP32-CAM صورة مباشرة إلى بوت تيليغرام. نُفّذ لعميل مع دليل تشغيل بالعربية.</span></p><a href="https://github.com/hayooka/esp32-cam-image-button-">hayooka/esp32-cam-image-button-</a></article>
+      <article class="card"><div class="top"><span class="meta"><span class="t-en">MSc coursework · 2026</span><span class="t-ar">مشروع ماجستير · 2026</span></span><svg class="ic" aria-hidden="true"><use href="#i-bulb"/></svg></div><h3><span class="t-en">Anomaly detection in power plants</span><span class="t-ar">كشف الحالات الشاذة في محطات الطاقة</span></h3><p><span class="t-en">GRU models that spot unusual readings in power plant sensor data.</span><span class="t-ar">نماذج GRU تكتشف القراءات غير الطبيعية في بيانات حساسات محطات الطاقة.</span></p></article>
+    </div>
+  </div>
+</div></section>
+
+<svg class="edge" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true" style="background:#F7F5EF"><path d="M0 80V48c40-30 80-30 110-6 30-34 90-34 120 0 28-22 70-22 96 2 36-40 104-40 140 0 26-20 62-20 86 4 34-32 90-32 120 0 30-26 74-26 100 0 36-36 98-36 130 2 24-18 58-18 80 0 40-30 92-30 118 0 30-24 70-24 100 0V80z" fill="#D9EDFA"/></svg>
+<section class="band cloudbg view" id="robotics" data-v="robotics" style="padding-top:clamp(20px,3vw,40px)"><div class="wrap">
+  <svg class="sprite" viewBox="0 0 170 150" aria-hidden="true"><use href="#cl2" x="10" y="80" width="120" height="60"/><g class="bob b"><use href="#i-drone" x="40" y="10" width="80" height="80"/></g><use href="#i-star" x="140" y="20" width="22" height="22"/></svg>
+  <div class="sec-h"><svg class="ico" aria-hidden="true"><use href="#i-drone"/></svg><span class="hand tag"><span class="t-en">Taking Flight</span><span class="t-ar">نحو التحليق</span></span><h2><span class="t-en">Robotics and competitions</span><span class="t-ar">الروبوتات والمسابقات</span></h2><p><span class="t-en">Robots I built, and the competitions where I tested them.</span><span class="t-ar">روبوتات بنيتها، ومسابقات اختبرتها فيها.</span></p></div>
+  <div class="grid2">
+    <article class="card big"><div class="top"><span class="meta"><span class="t-en">November 2025 · Singapore</span><span class="t-ar">نوفمبر 2025 · سنغافورة</span></span><svg class="ic" aria-hidden="true"><use href="#i-trophy"/></svg></div><h3><span class="t-en">World Robot Olympiad, Future Engineers</span><span class="t-ar">أولمبياد الروبوت العالمي، فئة مهندسو المستقبل</span></h3><div class="kpi"><div><b>36th</b><span class="t-en">worldwide</span><span class="t-ar">عالمياً</span></div><div><b>3rd</b><span class="t-en">in the Middle East</span><span class="t-ar">في الشرق الأوسط</span></div><div><b>1st</b><span class="t-en">in the GCC</span><span class="t-ar">خليجياً</span></div></div><p><span class="t-en">Designed and built the autonomous robot's control, sensor integration and navigation logic.</span><span class="t-ar">صمّمت وبنيت التحكم الذاتي للروبوت ودمج الحساسات ومنطق الملاحة.</span></p><div class="tags"><span>Autonomous navigation</span><span>Sensors</span><span>Control</span></div></article>
+    <article class="card"><div class="top"><span class="meta"><span class="t-en">April 2025 · AUM</span><span class="t-ar">أبريل 2025 · AUM</span></span><svg class="ic" aria-hidden="true"><use href="#i-flame"/></svg></div><h3><span class="t-en">AUM Robotex, Girls Firefighting</span><span class="t-ar">روبوتكس AUM، فئة إطفاء الحرائق للبنات</span></h3><div class="kpi"><div><b>5th</b><span class="t-en">among university teams</span><span class="t-ar">بين الفرق الجامعية</span></div></div><p><span class="t-en">Robot design, sensor integration and running the task under competition rules.</span><span class="t-ar">تصميم الروبوت ودمج الحساسات وتنفيذ المهمة وفق قواعد المسابقة.</span></p><div class="tags"><span>Robot design</span><span>Sensors</span></div></article>
+  </div>
+  <h3 class="sub"><span class="t-en">Behind the scenes</span><span class="t-ar">خلف الكواليس</span></h3>
+  <div class="grid2">
+    <article class="card"><div class="top"><span class="meta"><span class="t-en">November 2025 · Kuwait</span><span class="t-ar">نوفمبر 2025 · الكويت</span></span><svg class="ic" aria-hidden="true"><use href="#i-gear"/></svg></div><h3><span class="t-en">Technical volunteer, school robotics competition</span><span class="t-ar">متطوّعة تقنية، مسابقة روبوتات مدرسية</span></h3><p><span class="t-en">Helped school teams with robot setup, sensor troubleshooting and task preparation, alongside faculty.</span><span class="t-ar">ساعدت الفرق المدرسية في تجهيز الروبوتات وحل مشاكل الحساسات والتحضير للمهام، مع أعضاء هيئة التدريس.</span></p></article>
+    <article class="card"><div class="top"><span class="meta">2026</span><svg class="ic" aria-hidden="true"><use href="#i-robot"/></svg></div><h3><span class="t-en">Coaching for Robotex 2026</span><span class="t-ar">تدريب فريق لمسابقة Robotex 2026</span></h3><p><span class="t-en">Coaching young students in LEGO line-following with SPIKE Prime and PID, on a practice track we built ourselves.</span><span class="t-ar">أدرّب طلاباً صغاراً على تتبّع الخط بـ LEGO باستخدام SPIKE Prime وPID، على مسار تدريب صنعناه بأنفسنا.</span></p></article>
+  </div>
+  <h3 class="sub"><span class="t-en">Other competitions</span><span class="t-ar">مسابقات أخرى</span></h3>
+  <ul class="comp">
+    <li><span class="k"><span class="t-en">May 2026</span><span class="t-ar">مايو 2026</span></span><b><span class="t-en">13th Undergraduate Research &amp; Innovation Competition</span><span class="t-ar">مسابقة البحث والابتكار للطلاب الجامعيين الثالثة عشرة</span></b><span><span class="t-en">Qualified in AI &amp; ML with "Digital Twin System for ICS Cyberattack Response Generation"</span><span class="t-ar">تأهّلت في فئة الذكاء الاصطناعي بمشروع "Digital Twin System for ICS Cyberattack Response Generation"</span></span></li>
+    <li><span class="k"><span class="t-en">Feb 2026</span><span class="t-ar">فبراير 2026</span></span><b><span class="t-en">AUM Startup Challenge, Babson College</span><span class="t-ar">تحدي AUM للشركات الناشئة، كلية Babson</span></b><span><span class="t-en">Selected among 60 of 120 projects with "AlQuide", a wearable AR headband for people with hearing impairments</span><span class="t-ar">اختير ضمن 60 مشروعاً من 120 بفكرة "AlQuide"، عصابة رأس بالواقع المعزّز لذوي الإعاقة السمعية</span></span></li>
+    <li><span class="k"><span class="t-en">Oct 2025</span><span class="t-ar">أكتوبر 2025</span></span><b><span class="t-en">AUM Programming Competition</span><span class="t-ar">مسابقة البرمجة في AUM</span></b><span><span class="t-en">3rd place among university teams, in Python</span><span class="t-ar">المركز الثالث بين الفرق الجامعية، بلغة Python</span></span></li>
+    <li><span class="k"><span class="t-en">Oct 2025</span><span class="t-ar">أكتوبر 2025</span></span><b><span class="t-en">Cybersecurity Competition</span><span class="t-ar">مسابقة الأمن السيبراني</span></b><span><span class="t-en">University-level problem-solving challenges</span><span class="t-ar">تحديات حل مشكلات على مستوى الجامعة</span></span></li>
+  </ul>
+</div></section>
+
+<svg class="edge" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true" style="background:#D9EDFA"><path d="M0 80V48c40-30 80-30 110-6 30-34 90-34 120 0 28-22 70-22 96 2 36-40 104-40 140 0 26-20 62-20 86 4 34-32 90-32 120 0 30-26 74-26 100 0 36-36 98-36 130 2 24-18 58-18 80 0 40-30 92-30 118 0 30-24 70-24 100 0V80z" fill="#ffffff"/></svg>
+<section class="band white view" id="research" data-v="research" style="padding-top:clamp(20px,3vw,40px)"><div class="wrap">
+  <svg class="sprite" viewBox="0 0 170 150" aria-hidden="true"><use href="#cl" x="0" y="62" width="170" height="85"/><g class="bob c"><use href="#i-robot" x="20" y="4" width="64" height="64"/><use href="#i-book" x="88" y="22" width="48" height="48"/></g></svg>
+  <div class="sec-h"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg><span class="hand tag"><span class="t-en">Into the Blue</span><span class="t-ar">في عمق الأزرق</span></span><h2><span class="t-en">Research and publications</span><span class="t-ar">الأبحاث والمنشورات</span></h2><p><span class="t-en">Assistive technology for people with hearing loss.</span><span class="t-ar">تقنيات مساعدة لذوي الإعاقة السمعية.</span></p></div>
+  <div class="res">
+    <article class="card"><span class="k">IEEE · 2026</span><div><h3>A Non-Prosthetic Assistive System for Persons with Hearing Losses: Design and Experimental Investigation</h3><p><span class="t-en">F. AlHayek et al. IEEE BioSMART 2026, oral presentation by me: the full system design, AI architecture, methodology and results. Co-supervised by Dr. Karim Youssef and Dr. Sherif Said.</span><span class="t-ar">F. AlHayek وآخرون. مؤتمر IEEE BioSMART 2026، وقدّمتها شفهياً: تصميم النظام كاملاً وبنية الذكاء الاصطناعي والمنهجية والنتائج. بإشراف د. كريم يوسف ود. شريف سعيد.</span> DOI <a href="https://doi.org/10.1109/BioSMART71257.2026.11598267"><code>10.1109/BioSMART71257.2026.11598267</code></a></p></div></article>
+    <article class="card"><span class="k">MDPI · 2026</span><div><h3>Non-Prosthetic Assistive Technologies for Persons with Hearing Losses: A Survey</h3><p>R. Alsubaiei, F. AlHayek, M. Alashhaf, et al. <i>Technologies</i> (MDPI), vol. 14, no. 5, p. 302, 2026.</p></div></article>
+  </div>
+</div></section>
+
+<svg class="edge" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true" style="background:#ffffff"><path d="M0 80V48c40-30 80-30 110-6 30-34 90-34 120 0 28-22 70-22 96 2 36-40 104-40 140 0 26-20 62-20 86 4 34-32 90-32 120 0 30-26 74-26 100 0 36-36 98-36 130 2 24-18 58-18 80 0 40-30 92-30 118 0 30-24 70-24 100 0V80z" fill="#F7F5EF"/></svg>
+<section class="band ivory view" id="coursework" data-v="coursework" style="padding-top:clamp(20px,3vw,40px)"><div class="wrap">
+  <svg class="sprite" viewBox="0 0 170 150" aria-hidden="true"><use href="#cl2" x="20" y="78" width="140" height="70"/><g class="bob"><use href="#i-robot" x="56" y="10" width="72" height="72"/></g><g class="bob b"><use href="#i-gear" x="8" y="8" width="36" height="36"/></g></svg>
+  <div class="sec-h"><svg class="ico" aria-hidden="true"><use href="#i-circuit"/></svg><span class="hand tag"><span class="t-en">Cloud by Cloud</span><span class="t-ar">غيمة بعد غيمة</span></span><h2><span class="t-en">Engineering coursework</span><span class="t-ar">مشاريع المواد الهندسية</span></h2><p><span class="t-en">Thirteen builds from my BSc at AUM, from analog circuits up to hardware AI. Filter by field.</span><span class="t-ar">ثلاثة عشر مشروعاً من البكالوريوس في AUM، من الدارات التماثلية حتى الذكاء الاصطناعي على العتاد. اختر المجال.</span></p></div>
+  <div class="filters" role="group" aria-label="Filter by field" id="filters"></div>
+  <div class="cw" id="cw"></div>
+</div></section>
+
+<svg class="edge" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true" style="background:#F7F5EF"><path d="M0 80V48c40-30 80-30 110-6 30-34 90-34 120 0 28-22 70-22 96 2 36-40 104-40 140 0 26-20 62-20 86 4 34-32 90-32 120 0 30-26 74-26 100 0 36-36 98-36 130 2 24-18 58-18 80 0 40-30 92-30 118 0 30-24 70-24 100 0V80z" fill="#ffffff"/></svg>
+<section class="band white view" id="teaching" data-v="teaching" style="padding-top:clamp(20px,3vw,40px)"><div class="wrap">
+  <svg class="sprite" viewBox="0 0 170 150" aria-hidden="true"><use href="#cl" x="0" y="62" width="170" height="85"/><g class="bob b"><use href="#i-robot" x="30" y="2" width="68" height="68"/><use href="#i-bulb" x="100" y="0" width="44" height="44"/></g></svg>
+  <div class="sec-h"><svg class="ico" aria-hidden="true"><use href="#i-bulb"/></svg><span class="hand tag"><span class="t-en">Open Skies</span><span class="t-ar">سماء مفتوحة</span></span><h2><span class="t-en">Teaching and sharing</span><span class="t-ar">التعليم ومشاركة المعرفة</span></h2><p><span class="t-en">From 7-year-olds with paper circuits to teachers learning AI video tools.</span><span class="t-ar">من أطفال بعمر 7 سنوات مع الدارات الورقية إلى معلمين يتعلّمون أدوات الفيديو بالذكاء الاصطناعي.</span></p></div>
+  <div class="grid2">
+    <article class="card"><div class="top"><span class="meta"><span class="t-en">Since Aug 2026</span><span class="t-ar">منذ أغسطس 2026</span></span><svg class="ic" aria-hidden="true"><use href="#i-cloud"/></svg></div><h3><span class="t-en">Online tutor on Preply</span><span class="t-ar">مدرّسة على منصة Preply</span></h3><p><span class="t-en">One-to-one lessons in coding and AI, built around what each student wants to make.</span><span class="t-ar">دروس فردية في البرمجة والذكاء الاصطناعي، مبنية على ما يريد كل طالب أن يصنعه.</span></p><div class="tags"><span>Python</span><span>AI tools</span></div></article>
+    <article class="card"><div class="top"><span class="meta"><span class="t-en">Since Nov 2026</span><span class="t-ar">منذ نوفمبر 2026</span></span><svg class="ic" aria-hidden="true"><use href="#i-pi"/></svg></div><h3><span class="t-en">Lab assistant, Abdullah Al Salem University</span><span class="t-ar">مساعدة مختبر، جامعة عبدالله السالم</span></h3><p><span class="t-en">Supporting lab sessions for CCS 271 and CME 311 with Eng. Areej Abdelaal.</span><span class="t-ar">أساعد في مختبرات CCS 271 وCME 311 مع م. أريج عبدالعال.</span></p><div class="tags"><span>Labs</span></div></article>
+    <article class="card"><div class="top"><span class="meta"><span class="t-en">Workshops for children</span><span class="t-ar">ورش للأطفال</span></span><svg class="ic" aria-hidden="true"><use href="#i-circuit"/></svg></div><h3><span class="t-en">Electronics and Arduino, in Arabic and English</span><span class="t-ar">الإلكترونيات والأردوينو بالعربية والإنجليزية</span></h3><p><span class="t-en">Hands-on workshops for ages 10 to 13, and paper-circuit sessions designed in four stages from grade 1 to grade 9.</span><span class="t-ar">ورش عملية للأعمار من 10 إلى 13، وجلسات دارات ورقية مصمّمة على أربع مراحل من الصف الأول إلى التاسع.</span></p><div class="tags"><span>Arduino</span><span>Circuits</span></div></article>
+    <article class="card"><div class="top"><span class="meta"><span class="t-en">AI training</span><span class="t-ar">تدريب على الذكاء الاصطناعي</span></span><svg class="ic" aria-hidden="true"><use href="#i-robot"/></svg></div><h3><span class="t-en">Teacher training</span><span class="t-ar">تدريب المعلمين</span></h3><p><span class="t-en">Training teachers to make classroom videos with ChatGPT and Google Flow.</span><span class="t-ar">تدريب المعلمين على صناعة فيديوهات تعليمية بـ ChatGPT وGoogle Flow.</span></p><div class="tags"><span>ChatGPT</span><span>Google Flow</span><span>Generative AI</span></div></article>
+  </div>
+</div></section>
+
+<svg class="edge" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true" style="background:#ffffff"><path d="M0 80V48c40-30 80-30 110-6 30-34 90-34 120 0 28-22 70-22 96 2 36-40 104-40 140 0 26-20 62-20 86 4 34-32 90-32 120 0 30-26 74-26 100 0 36-36 98-36 130 2 24-18 58-18 80 0 40-30 92-30 118 0 30-24 70-24 100 0V80z" fill="#D9EDFA"/></svg>
+
+<footer id="contact">
+  <svg class="scene" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%">
+    <g class="drift b"><use href="#cl" x="80" y="300" width="300" height="150"/></g>
+    <g class="drift c"><use href="#cl2" x="700" y="200" width="200" height="100" opacity=".9"/></g>
+    <g class="drift c" style="color:#34536B"><use href="#i-drone" x="300" y="120" width="80" height="80"/></g><use href="#cl" x="-60" y="400" width="420" height="210"/><use href="#cl" x="1080" y="390" width="440" height="220"/><use href="#cl" x="520" y="430" width="420" height="210"/>
+  </svg>
+  <div class="in">
+    <span class="hand" style="font-size:30px"><span class="t-en">let's meet up here ☁</span><span class="t-ar" style="font-size:22px">لنلتقِ هنا ☁</span></span>
+    <h2><span class="t-en">Let's build or teach something together</span><span class="t-ar">لنبنِ أو نعلّم شيئاً معاً</span></h2>
+    <p><span class="t-en">Open to research, AI training and teaching roles, and internships.</span><span class="t-ar">متاحة لفرص البحث والتدريب على الذكاء الاصطناعي والتدريس والتدريب الصيفي.</span></p>
+    <div class="cta" style="justify-content:center"><a class="btn p" href="mailto:farah.alhayek.404@gmail.com">farah.alhayek.404@gmail.com</a><a class="btn s" href="https://github.com/hayooka">GitHub · hayooka</a></div>
+    <small>© 2026 Farah AlHayek</small>
+  </div>
+</footer>
+
+<script>
+{
+const P=[
+ ['emb','ENGR 132',['Voice-based smart door lock','قفل باب ذكي بالصوت'],['An Arduino listens through a sound sensor, runs an FFT to find the pitch of the voice, and only turns the servo to unlock when the pitch is in the adult range. Built to keep children out of a gym.','يستمع الأردوينو عبر حساس صوت ويحسب FFT لمعرفة طبقة الصوت، ولا يدير المحرك لفتح القفل إلا إذا كانت الطبقة ضمن مدى البالغين. صُمّم لمنع دخول الأطفال إلى النادي الرياضي.'],['Arduino UNO','FFT','Servo PWM'],'lock'],
+ ['emb','CE 362',['Medication dosing and reminder system','نظام تذكير وجرعات الأدوية'],['Reminds up to five patients of up to five doses each. Hardware timer interrupts count down each dose, with LED, buzzer and LCD alerts, a FIFO queue for clashing alarms, and serial logs.','يذكّر حتى خمسة مرضى بحتى خمس جرعات لكل منهم. تعدّ مقاطعات المؤقت كل جرعة، مع تنبيهات بالأضواء والجرس وشاشة LCD، وطابور FIFO للتنبيهات المتزامنة، وسجل عبر المنفذ التسلسلي.'],['Arduino Due','Timer interrupts','UART'],'pill'],
+ ['fpga','CE 337',['SVM classifier on an FPGA','مصنّف SVM على FPGA'],['A two-class support vector machine in VHDL that tells sunflowers from roses by stem length and petal width, with three selectable decision boundaries and the result on 7-segment displays.','آلة متجهات داعمة ثنائية الفئة مكتوبة بـ VHDL تميّز دوّار الشمس عن الورد من طول الساق وعرض البتلة، بثلاثة حدود قرار قابلة للاختيار، وتعرض النتيجة على شاشات 7-segment.'],['VHDL','Quartus Prime','ModelSim'],'flower'],
+ ['sw','Spring 2025',['Library system with AI recommendations','نظام مكتبة بتوصيات ذكية'],['A desktop library management app that recommends books using cosine similarity.','تطبيق سطح مكتب لإدارة المكتبة يقترح الكتب باستخدام تشابه جيب التمام (cosine similarity).'],['Python','PyQt5','scikit-learn'],'book'],
+ ['sw','Advanced C',['Car records manager','نظام إدارة بيانات السيارات'],['A command-line app for vehicle records that grows and shrinks its array with realloc, searches and deletes by VIN, filters by year, and saves everything to a file.','تطبيق سطر أوامر لسجلات السيارات يكبّر المصفوفة ويصغّرها بـ realloc، ويبحث ويحذف برقم الهيكل VIN، ويفلتر حسب السنة، ويحفظ كل شيء في ملف.'],['C','Dynamic memory','File I/O'],'car'],
+ ['sw','CE 368',['LZW data compression','ضغط البيانات بخوارزمية LZW'],['The Lempel-Ziv-Welch algorithm in C with a linked-list dictionary, plus a study of how string length and repeated characters change the compression ratio.','خوارزمية Lempel-Ziv-Welch بلغة C مع قاموس من قوائم مترابطة، ودراسة لتأثير طول النص وتكرار الأحرف على نسبة الضغط.'],['C','Linked lists','Compression'],'zip'],
+ ['net','CE 463',['Multi-branch network design','تصميم شبكة متعددة الفروع'],['A central office, a remote branch and an ISP in Cisco Packet Tracer, addressed with VLSM, routed with RIPv1 and static default routes, and tested with ping and traceroute.','مكتب رئيسي وفرع ومزوّد إنترنت في Cisco Packet Tracer، بعنونة VLSM وتوجيه RIPv1 ومسارات افتراضية ثابتة، واختبار بـ ping وtraceroute.'],['Packet Tracer','VLSM','RIPv1'],'net'],
+ ['sig','EE/CE 301',['Signal transformation and Gaussian filtering','تحويل الإشارات والترشيح الغاوسي'],['Time shifting, scaling and Fourier analysis of a signal in MATLAB, then a Gaussian low-pass filter in the frequency domain and reconstruction with the inverse FFT.','إزاحة الإشارة زمنياً وتحجيمها وتحليلها بفورييه في MATLAB، ثم مرشّح غاوسي تمرير منخفض في مجال التردد وإعادة البناء بـ FFT العكسي.'],['MATLAB','FFT','Filters'],'wave'],
+ ['ana','EE/CE 255',['H-bridge driver for a shake table','دارة H-bridge لطاولة اهتزاز'],['A MOSFET H-bridge with NOT gates, driven by Arduino PWM, that reverses a DC motor to shake an earthquake-simulation table, with protective diodes and indicator LEDs. PSpice results were checked against hand calculations, and the design follows the IEC 60950-1 safety standard.','دارة H-bridge من ترانزستورات MOSFET وبوابات NOT، يقودها الأردوينو بـ PWM لعكس اتجاه محرك وهزّ طاولة محاكاة الزلازل، مع ثنائيات حماية وأضواء مؤشرة. قورنت نتائج PSpice بالحسابات اليدوية، ويتبع التصميم معيار السلامة IEC 60950-1.'],['MOSFET','H-bridge','PSpice','IEC 60950-1'],'motor'],
+ ['ana','EE/CE 202',['Three-band audio equalizer','معادل صوت ثلاثي النطاقات'],['Active Butterworth low-pass, band-pass and high-pass op-amp filters for bass, mid and treble, with component values worked out from student ID parameters and cutoffs checked in PSpice.','مرشّحات Butterworth فعّالة بمضخمات عمليات للترددات المنخفضة والمتوسطة والعالية، حُسبت قيم عناصرها من الأرقام الجامعية، وتم التحقق من ترددات القطع في PSpice.'],['Op-amps','Butterworth','PSpice'],'head'],
+ ['ana','EE/CE 201',['Laser and weight security alarm','نظام إنذار بالليزر والوزن'],['An LDR on a laser beam and a force-sensitive resistor feed LM741 comparators, and the alarm sounds only when both sensors trip. With Joumanah AlAjmi and Hessah Alenezi, Fall 2023.','مقاومة ضوئية LDR على شعاع ليزر ومقاومة حساسة للضغط FSR تغذّيان مقارنات LM741، ولا يعمل الإنذار إلا إذا استُثير الحساسان معاً. مع جمانة العجمي وحصة العنزي، خريف 2023.'],['LM741','LDR','FSR'],'bulb'],
+ ['ana','EE/CE 208',['BJT audio and RF transmitter','مرسل صوتي وراديوي بترانزستورات BJT'],['A three-stage transmitter simulated in PSpice: a common-emitter audio amplifier, an LC resonant stage for the carrier, and an RF power amplifier.','مرسل من ثلاث مراحل بمحاكاة PSpice: مضخم صوت بباعث مشترك، ومرحلة رنين LC للموجة الحاملة، ومضخم قدرة RF.'],['BJT','LC oscillator','PSpice'],'wave'],
+ ['ana','EE/CE 201 lab',['Active audio crossover','دارة فصل ترددات صوتية فعّالة'],['Op-amp filters and integrators that split one audio signal into a low-frequency output and a high-frequency output for a multi-speaker system.','مرشّحات ومكاملات بمضخمات عمليات تقسم الإشارة الصوتية إلى مخرج للترددات المنخفضة ومخرج للترددات العالية لنظام متعدد السمّاعات.'],['Op-amps','Active filters','Audio'],'speaker']
+];
+const D={all:['All','الكل'],emb:['Embedded','أنظمة مدمجة'],fpga:['FPGA','FPGA'],sw:['Software','برمجيات'],net:['Networking','شبكات'],sig:['Signals','إشارات'],ana:['Analog','دارات تماثلية']};
+const root=document.documentElement,fl=document.getElementById('filters'),cw=document.getElementById('cw'),lb=document.getElementById('lang');
+let cur='all',L=0;
+const render=()=>{
+  fl.innerHTML=Object.keys(D).map(k=>{const n=k==='all'?P.length:P.filter(p=>p[0]===k).length;return `<button type="button" id="f-${k}" data-k="${k}" aria-pressed="${k===cur}">${D[k][L]}<small>${n}</small></button>`}).join('');
+  cw.innerHTML=P.filter(p=>cur==='all'||p[0]===cur).map(p=>`<article class="card"><div class="top"><span class="dom">${D[p[0]][L]} · ${p[1]}</span><svg class="ic" aria-hidden="true"><use href="#i-${p[5]}"/></svg></div><h3>${p[2][L]}</h3><p>${p[3][L]}</p><div class="tags">${p[4].map(t=>`<span>${t}</span>`).join('')}</div></article>`).join('');
+};
+const setLang=ar=>{
+  L=ar?1:0;root.lang=ar?'ar':'en';root.dir=ar?'rtl':'ltr';root.className=ar?'ar':'en';
+  lb.textContent=ar?'English':'عربي';lb.setAttribute('aria-label',ar?'Switch to English':'التبديل إلى العربية');
+  const kp=document.querySelector('.floaty .keep');if(kp){if(ar)kp.setAttribute('transform','translate(176 0) scale(-1 1)');else kp.removeAttribute('transform')}
+  document.title=ar?'فرح الحايك':'Farah AlHayek';
+  try{localStorage.setItem('lang',ar?'ar':'en')}catch(e){}
+  render();pagers();
+};
+
+const V=['home','projects','robotics','research','coursework','teaching'];
+const N={home:['Home','الرئيسية'],about:['About me','عنّي'],projects:['Projects','المشاريع'],robotics:['Robotics','الروبوتات'],research:['Research','الأبحاث'],coursework:['Coursework','المواد'],teaching:['Teaching','التعليم'],next:['What\u2019s next','القادم']};
+const views=[...document.querySelectorAll('.view')];
+const pagers=()=>{document.querySelectorAll('.pager').forEach(p=>p.remove());
+  V.slice(1).forEach((v,i)=>{const s=document.getElementById(v).querySelector('.wrap');const pv=V[i],nx=V[i+2];
+    const d=document.createElement('div');d.className='pager';
+    d.innerHTML=`<a href="#${pv==='home'?'explore':pv}">${L?'→':'←'} ${N[pv][L]}</a>`+(nx?`<a class="nx" href="#${nx}">${N[nx][L]} ${L?'←':'→'}</a>`:`<a class="nx" href="#next">${N.next[L]} ${L?'←':'→'}</a>`);
+    s.appendChild(d)});};
+let curV='';
+const route=()=>{
+  const id=(location.hash||'#home').slice(1)||'home';
+  const el=document.getElementById(id);
+  const view=el?(el.closest('.view')||null):null;
+  const v=view?view.dataset.v:(el?curV||'home':'home');
+  if(v!==curV){views.forEach(x=>x.classList.toggle('on',x.dataset.v===v));curV=v;
+    }
+  const tgt=(V.includes(id)||id==='home')?v:id;document.querySelectorAll('.links a').forEach(a=>{const t=a.getAttribute('href').slice(1);if(t===tgt)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  if(el&&el!==view&&id!=='top'){requestAnimationFrame(()=>el.scrollIntoView({block:'start'}))}else{requestAnimationFrame(()=>window.scrollTo(0,0))}
+};
+addEventListener('hashchange',route);
+fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.k;render();document.getElementById('f-'+cur).focus()});
+lb.addEventListener('click',()=>setLang(L===0));
+let saved='en';try{saved=localStorage.getItem('lang')||'en'}catch(e){}
+setLang(saved==='ar');
+route();
+}
+</script>
+</body>
+</html>
