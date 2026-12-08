@@ -136,8 +136,8 @@ code{overflow-wrap:anywhere;font-size:14px}
 .cw .card h3{font-size:19px;line-height:1.3}
 .cw .card p{font-size:15px}
 .dom{font-size:13px;font-weight:600;color:var(--deep)}
-.card a{align-self:flex-start;color:var(--deep);font-weight:600;text-decoration:none;background:rgba(127,189,230,.2);padding:3px 10px;border-radius:8px;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:background .15s,color .15s}
-.card a:hover{background:rgba(127,189,230,.45);color:var(--ink2)}
+.card a{align-self:flex-start;color:var(--deep);font-weight:600;text-decoration:none;background:rgba(127,189,230,.42);padding:3px 10px;border-radius:8px;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:background .15s,color .15s}
+.card a:hover{background:rgba(127,189,230,.65);color:var(--ink2)}
 .card a code{font-weight:500}
 .cw .repo{font-size:14px;margin-top:4px}
 
@@ -409,7 +409,7 @@ html.ar .tile .go{transform:scaleX(-1)}
     <span class="hand" style="font-size:30px"><span class="t-en">let's meet up here ☁</span><span class="t-ar" style="font-size:22px">لنلتقِ هنا ☁</span></span>
     <h2><span class="t-en">Let's build or teach something together</span><span class="t-ar">لنبنِ أو نعلّم شيئاً معاً</span></h2>
     <p><span class="t-en">Open to research, AI training and teaching roles, and internships.</span><span class="t-ar">متاحة لفرص البحث والتدريب على الذكاء الاصطناعي والتدريس والتدريب الصيفي.</span></p>
-    <div class="cta" style="justify-content:center"><a class="btn p" id="mail" href="mailto:farah.alhayek.404@gmail.com" title="Click to copy">farah.alhayek.404@gmail.com</a><a class="btn s" href="https://github.com/hayooka">GitHub · hayooka</a></div>
+    <div class="cta" style="justify-content:center"><a class="btn p" id="mail" href="mailto:farah.alhayek.404@gmail.com" title="Click to copy my email">farah.alhayek.404@gmail.com</a><a class="btn s" href="https://github.com/hayooka">GitHub · hayooka</a></div>
     <small>© 2026 Farah AlHayek</small>
   </div>
 </footer>
@@ -471,10 +471,15 @@ fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
 lb.addEventListener('click',()=>setLang(L===0));
 const ml=document.getElementById('mail');
 if(ml){const addr='farah.alhayek.404@gmail.com';let t;
-  ml.addEventListener('click',()=>{
-    const done=()=>{ml.textContent=L?'تم نسخ البريد ✓':'Email copied ✓';clearTimeout(t);t=setTimeout(()=>{ml.textContent=addr},2500)};
-    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(addr).then(done,done)}
-    else{const x=document.createElement('textarea');x.value=addr;x.style.position='fixed';x.style.opacity='0';document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}x.remove();done()}
+  const show=ok=>{ml.textContent=ok?(L?'تم نسخ البريد ✓':'Email copied ✓'):addr;clearTimeout(t);t=setTimeout(()=>{ml.textContent=addr},2500)};
+  ml.addEventListener('click',e=>{
+    e.preventDefault();
+    let ok=false;
+    const x=document.createElement('textarea');x.value=addr;x.setAttribute('readonly','');x.style.position='fixed';x.style.top='0';x.style.opacity='0';
+    document.body.appendChild(x);x.select();x.setSelectionRange(0,addr.length);
+    try{ok=document.execCommand('copy')}catch(err){}
+    x.remove();
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(addr).then(()=>show(true),()=>show(ok))}else{show(ok)}
   });}
 let saved='en';try{saved=localStorage.getItem('lang')||'en'}catch(e){}
 setLang(saved==='ar');
